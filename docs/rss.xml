@@ -5,9 +5,18 @@
     <link>https://www.cfmradio.fr/emissions/evolution-minimale</link>
     <description>Flux non officiel généré automatiquement à partir du site cfmradio.fr</description>
     <language>fr-fr</language>
-    <itunes:image href="https://www.cfmradio.fr/_img/__upload/evo-mini-42jpg@978.jpg" />
-    <lastBuildDate>Wed, 09 Dec 2026 19:39:57 +0000</lastBuildDate>
+    <itunes:image href="https://www.cfmradio.fr/_img/__upload//img_20230721_064935jpg@086_1300.jpeg" />
+    <lastBuildDate>Thu, 10 Dec 2026 21:37:05 +0000</lastBuildDate>
 
+    <item>
+      <title>Abracadabra</title>
+      <link>https://www.cfmradio.fr/abracadabra</link>
+      <guid isPermaLink="true">https://www.cfmradio.fr/abracadabra</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On avance du plus petit degré d’intervalle possible de capacité...  Toujours bien rap!  On écoute pleins de nouveautés.  Les derniers sons du moment.  Des futurs classiques...  Et la magie opère.</description>
+      <enclosure url="https://media.cfmradio.fr/deportage/vlf-evomini251217re241218@0d4.mp3" type="audio/mpeg" />
+      <itunes:duration>58 min</itunes:duration>
+    </item>
     <item>
       <title>Tout azimut !</title>
       <link>https://www.cfmradio.fr/tout-azimut-</link>
@@ -60,7 +69,7 @@
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
       <description>Yo ! C’est la rentrée musicale !  Toujours copié jamais égalé !  On fait cela depuis l’enfance ça fait une distance. La tête dans le casque, amusez-vous bien !   Sacrée ratatouille sonore et tempête de son. Normal. On est là, on ouvre le bal !</description>
       <enclosure url="https://media.cfmradio.fr/deportage/vlf-evomini261007@c6e.mp3" type="audio/mpeg" />
-      <itunes:duration>45 min</itunes:duration>
+      <itunes:duration>48 min</itunes:duration>
     </item>
     <item>
       <title>Plus de club jeune</title>
@@ -96,7 +105,7 @@
       <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
       <description>Tout est clair, limpide ! Le meilleur de l’actu musicale Rap ! Rémirex et bigponps lancent des éclairs. Quelle belle ambiance ! Idéal, à écouter avant de partir en soirée    Bonne écoute !</description>
       <enclosure url="https://media.cfmradio.fr/deportage/vlf-evomini260304@029.mp3" type="audio/mpeg" />
-      <itunes:duration>45 min</itunes:duration>
+      <itunes:duration>48 min</itunes:duration>
     </item>
     <item>
       <title>Multiprise galaxy</title>
@@ -159,7 +168,7 @@
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
       <description>Encore plus de rap toujours !  Les actus musicales rap et Afrobeat !  Des nouveautés !!  Bonne écoute !</description>
       <enclosure url="https://media.cfmradio.fr/deportage/vlf-evomini260401@06a.mp3" type="audio/mpeg" />
-      <itunes:duration>45 min</itunes:duration>
+      <itunes:duration>48 min</itunes:duration>
     </item>
     <item>
       <title>Au labo !!</title>
@@ -375,7 +384,7 @@
       <pubDate>Wed, 30 Oct 2024 00:00:00 +0000</pubDate>
       <description>Ça fuse plus vite que dans une voiture!  Le temps passe plus vite si on provient du futur...  Aucun décalage horaire, c’est comme à la radio!  Bonne évolution minimale à tous !!</description>
       <enclosure url="https://media.cfmradio.fr/deportage/vlf-evomini241030@3f4.mp3" type="audio/mpeg" />
-      <itunes:duration>45 min</itunes:duration>
+      <itunes:duration>48 min</itunes:duration>
     </item>
     <item>
       <title>C’est la Zone !</title>
@@ -447,7 +456,7 @@
       <pubDate>Wed, 07 Feb 2024 00:00:00 +0000</pubDate>
       <description>Des nouveautés, des musiques indé! Africa song, classic rap!! Belle Salade Musicale!! Une playlist de dingue!</description>
       <enclosure url="https://media.cfmradio.fr/deportage/vlf-evomini240207@10b.mp3" type="audio/mpeg" />
-      <itunes:duration>45 min</itunes:duration>
+      <itunes:duration>48 min</itunes:duration>
     </item>
     <item>
       <title>Les fêtes</title>
